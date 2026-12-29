@@ -1,3 +1,5 @@
+<img src=".github/icon.png" width="96" height="96" alt="FamVPN">
+
 # FamVPN для Android · FamVPN for Android
 
 Сборки клиента FamVPN для Android. FamVPN основан на
